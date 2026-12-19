@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop | Glow It Up</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="logo">Glow It Up</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="shop.html" class="active">Shop</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="cart-toggle" onclick="toggleCart()">
+      Cart <span class="cart-count" id="cartCount">0</span>
+    </button>
+  </div>
+</nav>
+
+<div class="cart-drawer" id="cartDrawer">
+  <div class="cart-header">
+    <h3>Your Cart</h3>
+    <button onclick="toggleCart()">✕</button>
+  </div>
+  <div class="cart-items" id="cartItems">
+    <p class="empty-cart">Your cart is empty.</p>
+  </div>
+  <div class="cart-footer">
+    <div class="cart-total">Total: <span id="cartTotal">P0.00</span></div>
+    <button class="btn-whatsapp" onclick="sendWhatsAppOrder()">
+      Order via WhatsApp
+    </button>
+  </div>
+</div>
+
+<section class="page-header">
+  <h1>Our Products</h1>
+  <p>Facial creams, masks, and serums for every skin type.</p>
+</section>
+
+<section class="shop-section">
+  <div class="product-grid" id="shopGrid"></div>
+</section>
+
+<footer class="footer">
+  <div class="footer-inner">
+    <div>
+      <h4>Glow It Up</h4>
+      <p>Selebi Phikwe, Botswana</p>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <p>📞 77429103</p>
+      <p>✉️ legaswaadolf4@email.com</p>
+    </div>
+  </div>
+  <p class="copyright">© 2026 Glow It Up. All rights reserved.</p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
