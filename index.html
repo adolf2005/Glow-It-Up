@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Glow It Up | Facial Products — Selebi Phikwe</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<!-- NAV -->
+<nav class="nav">
+  <div class="nav-inner">
+    <a href="index.html" class="logo">Glow It Up</a>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="shop.html">Shop</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="cart-toggle" onclick="toggleCart()">
+      Cart <span class="cart-count" id="cartCount">0</span>
+    </button>
+  </div>
+</nav>
+
+<!-- CART DRAWER -->
+<div class="cart-drawer" id="cartDrawer">
+  <div class="cart-header">
+    <h3>Your Cart</h3>
+    <button onclick="toggleCart()">✕</button>
+  </div>
+  <div class="cart-items" id="cartItems">
+    <p class="empty-cart">Your cart is empty.</p>
+  </div>
+  <div class="cart-footer">
+    <div class="cart-total">Total: <span id="cartTotal">P0.00</span></div>
+    <button class="btn-whatsapp" onclick="sendWhatsAppOrder()">
+      Order via WhatsApp
+    </button>
+  </div>
+</div>
+
+<!-- HERO with scroll-driven video -->
+<section class="hero" id="hero">
+  <video class="hero-video" autoplay muted loop playsinline id="heroVideo">
+    <source src="https://videos.pexels.com/video-files/3762903/3762903-uhd_2560_1440_25fps.mp4" type="video/mp4">
+  </video>
+  <div class="hero-overlay"></div>
+  <div class="hero-content">
+    <h1>Glow It Up</h1>
+    <p>Facial products for radiant skin — Selebi Phikwe</p>
+    <a href="shop.html" class="btn-primary">Shop Now</a>
+  </div>
+</section>
+
+<!-- BLURRED SLIDESHOW SECTION (scroll-driven) -->
+<section class="slideshow-section" id="slideshow">
+  <div class="slideshow-bg" id="slideshowBg"></div>
+  <div class="slideshow-overlay"></div>
+  <div class="slideshow-content">
+    <h2>Real Results, Real Glow</h2>
+    <p>See the difference our facial creams and masks make.</p>
+  </div>
+</section>
+
+<!-- FEATURED PRODUCTS -->
+<section class="featured">
+  <h2>Best Sellers</h2>
+  <div class="product-grid" id="featuredGrid"></div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-inner">
+    <div>
+      <h4>Glow It Up</h4>
+      <p>Selebi Phikwe, Botswana</p>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <p>📞 77429103</p>
+      <p>✉️ legaswaadolf4@email.com</p>
+    </div>
+  </div>
+  <p class="copyright">© 2026 Glow It Up. All rights reserved.</p>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
